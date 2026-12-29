@@ -49,7 +49,7 @@
 <p>
   <strong>❓ 解决什么问题</strong><br />
   现在 AI 写标书的付费工具非常多，但是价格都超级高，一份标书几十块，除非企业给报销，小企业的牛马根本用不起。免费的工具质量又非常差，OpenBidKit 力争做投标领域的 OpenClaw，提供开箱即用的优质标书编写工具。<br />
-  实测10万字纯文字技术方案，使用推荐中转站的五折DeepSeek，空闲时段仅需 <strong>2.11元</strong>。
+  实测10万字纯文字技术方案，使用 DeepSeek 空闲优惠时段配合前缀缓存优化，成本低至 <strong>2.11元</strong>。
 </p>
 
 <div align="center">
@@ -57,92 +57,6 @@
     <img src="./assets/readme/workspace-preview.webp" width="860" alt="易标投标工具箱本地桌面工作区：支持招标文件解析、AI智能编标、图文并茂Word实时排版预览、全文一致性检查与合规检查一体化闭环" />
   </p>
 </div>
-
-<br />
-
-## 赞助商
-
-<table>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/packycode" target="_blank">
-        <img src="./assets/readme/sponsors/packycode.webp" width="300" alt="PackyCode" />
-      </a>
-    </td>
-    <td valign="middle">
-      PackyCode 是一家稳定、高效的 API 中转服务商，一句话接入主流大模型。统一域名、统一密钥、智能容灾切换，97% 可用性。人民币1:1充值，无汇率无手续费坑，新用户首充立享折扣 + $1免费体验额度，多分组折扣低至 2 折起，提供专属Codex/Claude Code高速通道。<a href="https://s.markup.com.cn/packycode">点此链接注册</a>，立即开始使用！
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/ctapi" target="_blank">
-        <img src="./assets/readme/sponsors/crazytoken.webp" width="300" alt="CrazyToken" />
-      </a>
-    </td>
-    <td valign="middle">
-      <a href="https://s.markup.com.cn/ctapi">CrazyToken</a> 提供 Claude、GPT、Gemini、Kimi、GLM、DeepSeek、Qwen、Grok 等主流模型 API，接入 OpenBidKit，轻松完成标书编写、扩写与润色。<br />
-      💰<strong>低至 0.05×</strong>：最高省 99%，Token 级账单透明可查。<br />
-      ✨<strong>官方原生通道</strong>：不掺水、不混模、不压缩长上下文，保持模型原生输出体验。<br />
-      ⚡<strong>稳定高速，高并发不限流</strong>：让技术方案编写、章节扩写与多任务处理更顺畅。<br />
-      🎁<strong>新用户注册赠送 $20(需要加群私聊群主)</strong>：通过<a href="https://s.markup.com.cn/ctapi">专属链接</a>注册即领体验额度，充值额外加赠；<strong>提供 1 对 1 真人远程配置</strong>服务，协助完成模型 API 接入。
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/a6api" target="_blank">
-        <img src="./assets/readme/sponsors/a6api.webp" width="300" alt="A6 Token 交易所" />
-      </a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://s.markup.com.cn/a6api">【AI Token 交易平台 · Token界拼多多】</a></strong><br />
-      🛒 <strong>万家竞价，一站比价</strong><br />
-      GPT 倍率低至 0.01。智能路由自动挑又快又省的渠道，一个 Key 用全网模型<br />
-      🛡 <strong>保真渠道，假一赔十</strong><br />
-      严查掺水、假冒和 Token 虚标，价格低，品质不打折。<br />
-      🎁 <strong><a href="https://s.markup.com.cn/a6api">点此直达 - 每天免费 1000 万 Token</a></strong><br />
-      每天自动刷新，天天能用。每邀请 1 位好友注册，再送 1000 万，永不过期！
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://www.qiniu.com/" target="_blank">
-        <img src="./assets/readme/sponsors/qiniu.webp" width="300" alt="七牛云" />
-      </a>
-    </td>
-    <td valign="middle">
-      七牛云是易标投标工具箱的服务赞助商，通过「<a href="https://www.qiniu.com/ai-open-source-support#project-examples">AI 开源项目扶持计划</a>」为项目提供云资源支持。<a href="https://www.qiniu.com/">访问七牛云官网</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/prodclub" target="_blank">
-        <img src="./assets/readme/sponsors/prodclub.webp" width="300" alt="ProdClub" />
-      </a>
-    </td>
-    <td valign="middle">
-      ProdClub 专注 ChatGPT 会员原号直充，源头接单，日成交千单，充值稳定靠谱。支持 Plus、Pro 5X 20X多档套餐，扫码付款后自动开通，直接充入你自己的账号。同时支持 plus 升级 pro 退差价服务，提供 7×24 小时在线客服，售前售后随时可联系，并支持开具发票，购买有凭证、服务有着落。另提供 ChatGPT/Codex 接码服务。<a href="https://s.markup.com.cn/prodclub">欢迎访问https://prodclub.xyz/r/SP7CGN</a>，使用优惠码 SP7CGN 享优惠，具体价格以下单页为准。
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/sjbg" target="_blank">
-        <img src="./assets/readme/sponsors/sjbg.webp" width="300" alt="四川利翔会计师事务所有限责任公司" />
-      </a>
-    </td>
-    <td valign="middle">
-      四川利翔会计师事务所有限责任公司成立于1995年1月25日。专注各种审计报告，企业合并、分立、清算；决算审计；民办非；企业年报；验资；绩效评价；任中、离任审计；会计顾问；司法会计鉴证；提供会计、税务、管理咨询；会计培训；科技项目验收；企业投资项目可行性研究方案等。业务全国可接！联系电话：18782234757，微信同号。邮箱：18782234757@163.com。网址：<a href="https://s.markup.com.cn/sjbg">https://bidpower.cc.cd</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <img src="./assets/readme/sponsors/dxbs.webp" width="300" alt="海立制标 - 专职代写标书" />
-    </td>
-    <td valign="middle">
-      <strong>专职代写标书</strong>：15年标书经验，精通军队采购、国家电网、政府采购、电子标与暗标全流程操盘；急单加急可接、连夜赶工不误期，评标专家视角写标，三级审核严把质量关，标书质量与交付时效双保障，又能拿高分、不废标。<br />
-      📞 <strong>电话</strong>：15075282003 ｜ <strong>微信号</strong>：m416563994 ｜ <strong>QQ号</strong>：404624070
-    </td>
-  </tr>
-</table>
 
 <br />
 
@@ -293,7 +207,7 @@ OpenBidKit_Yibiao/
 ├── analytics/             # Cloudflare Worker 在线服务与管理后台
 ├── sql/                   # 工作区 SQLite 目标表结构
 ├── assets/                # README 视觉资产与 Star History 图表
-└── screenshots/           # 赞助商与交流群图片资源
+└── screenshots/           # 预览截图与交流群图片资源
 ```
 
 </details>

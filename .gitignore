@@ -1,6 +1,9 @@
 # 项目特定的忽略文件
 # ===================
 
+# Git worktree 开发目录
+.worktrees/
+
 # 用户配置文件
 user_config.json
 config.json

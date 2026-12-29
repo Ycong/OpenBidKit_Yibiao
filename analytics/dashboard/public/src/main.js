@@ -1,5 +1,4 @@
 import { loadSettings, saveSettings } from './api.js';
-import { bindAdEvents, loadAds } from './pages/ads.js';
 import { loadAgentRuntime } from './pages/agentRuntime.js';
 import { bindChangelogEvents, loadChangelogs } from './pages/changelog.js';
 import { loadClients, loadClientDetail, loadIpStats, setupIpStatsActions } from './pages/clients.js';
@@ -36,7 +35,6 @@ const tabLoaders = {
   changelog: () => loadChangelogs(),
   license: () => loadLicenseConfig(),
   resources: () => loadResources(),
-  ads: () => loadAds(),
   plugins: () => loadPlugins(),
   dependencies: () => loadDependencies(),
   'model-info-cache': () => loadModelInfoCache(),
@@ -144,7 +142,6 @@ function bindEvents() {
   state.generateOfflineLicenseButton.addEventListener('click', generateOfflineLicense);
   state.downloadOfflineLicenseButton.addEventListener('click', downloadOfflineLicense);
   bindResourceEvents();
-  bindAdEvents();
   setupPluginsPage();
   setupDependenciesPage();
   setupModelInfoCachePage();

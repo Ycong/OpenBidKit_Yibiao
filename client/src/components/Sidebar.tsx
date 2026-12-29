@@ -5,7 +5,6 @@ import NoticeBoardDialog from '../features/notice/components/NoticeBoardDialog';
 import { useNoticeUnread } from '../features/notice/hooks/useNoticeUnread';
 import type { AppMenuItem, SectionId } from '../shared/types/navigation';
 import { AppDialog, useNoticeToast } from '../shared/ui';
-import SidebarAdCard from './SidebarAdCard';
 import logoUrl from '../../assets/icon_256.png';
 import groupChatQrUrl from '../../assets/group-chat-qr.png';
 
@@ -138,8 +137,6 @@ function Sidebar({ activeSection, developerMode, onSectionChange }: SidebarProps
           return collapsed ? wrapTooltip(item.label, button) : button;
         })}
       </nav>
-
-      <SidebarAdCard collapsed={collapsed} />
 
       <div className="sidebar-footer">
         <div className="sidebar-footer-shortcuts">

@@ -63,7 +63,7 @@ function getLicenseSourceLabel(status: LicenseRuntimeStatus | null) {
 
 const textModelProviders: Array<ModelProviderOption<TextModelProvider>> = [
   { value: 'official', label: '易标官方API', tier: 'gold', badge: '推荐·官方' },
-  { value: 'jinlong', label: '金龙中转站', tier: 'silver', badge: '推荐·支持接入任意工具' },
+  { value: 'jinlong', label: '金龙中转站' },
   { value: 'volcengine', label: '火山方舟' },
   { value: 'deepseek', label: 'DeepSeek' },
   { value: 'agnes', label: 'Agnes AI' },
@@ -101,7 +101,7 @@ async function persistSettingsConfig(config: ClientConfig) {
 }
 
 const textProviderApiKeyUrls: Partial<Record<TextModelProvider, string>> = {
-  jinlong: 'https://s.markup.com.cn/jl',
+  jinlong: 'https://jlaudeapi.com',
   volcengine: 'https://console.volcengine.com/ark/region:ark+cn-beijing/apiKey',
   deepseek: 'https://platform.deepseek.com/api_keys',
   agnes: 'https://platform.agnes-ai.com/settings/apiKeys',
@@ -212,7 +212,7 @@ function textProfileFromState(textModel: SettingsPageState['textModel']): TextMo
 
 const imageProviders: Array<ModelProviderOption<ImageModelProvider>> = [
   { value: 'official', label: '易标官方API', tier: 'gold', badge: '推荐·官方' },
-  { value: 'jinlong', label: '金龙中转站', tier: 'silver', badge: '推荐·支持接入任意工具' },
+  { value: 'jinlong', label: '金龙中转站' },
   { value: 'volcengine', label: '火山方舟' },
   { value: 'google-ai-studio', label: 'Google AI Studio' },
   { value: 'agnes', label: 'Agnes AI' },
@@ -376,7 +376,7 @@ const imageProviderDefaults: ImageModelProfiles = {
 
 const imageProviderApiKeyUrls: Record<ImageModelProvider, string> = {
   official: '',
-  jinlong: 'https://s.markup.com.cn/jl',
+  jinlong: 'https://jlaudeapi.com',
   volcengine: 'https://console.volcengine.com/ark/region:ark+cn-beijing/apiKey',
   'google-ai-studio': 'https://aistudio.google.com/api-keys',
   agnes: 'https://platform.agnes-ai.com/settings/apiKeys',

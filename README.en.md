@@ -49,7 +49,7 @@
 <p>
   <strong>❓ What Problem Does It Solve?</strong><br />
   There are many paid AI bid-writing tools today, but they are extremely expensive — a single proposal can cost tens of yuan, which small teams can hardly afford without corporate reimbursement. Free tools, on the other hand, often deliver poor quality. OpenBidKit aims to become the OpenClaw of the bidding field by providing an out-of-the-box, high-quality proposal writing tool.<br />
-  In a real-world benchmark, generating a 100,000-character text-only technical proposal using a 50%-off DeepSeek route via a recommended relay during off-peak hours cost only <strong>CNY 2.11</strong>.
+  In a real-world benchmark, generating a 100,000-character text-only technical proposal using DeepSeek off-peak pricing with prompt prefix caching cost as little as <strong>CNY 2.11</strong>.
 </p>
 
 <div align="center">
@@ -57,92 +57,6 @@
     <img src="./assets/readme/workspace-preview.webp" width="860" alt="OpenBidKit local desktop workspace: end-to-end tender parsing, AI bid writing, rich Word live preview, full-document consistency audit, and compliance checking" />
   </p>
 </div>
-
-<br />
-
-## Sponsors
-
-<table>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/packycode" target="_blank">
-        <img src="./assets/readme/sponsors/packycode.webp" width="300" alt="PackyCode" />
-      </a>
-    </td>
-    <td valign="middle">
-      Access leading AI models through PackyCode with one API endpoint and one API key. Enjoy fast, reliable access with automatic failover and dedicated high-speed routes for Codex and Claude Code. Get started with $1 in free credits, a discount on your first top-up, and savings of up to 80% on eligible routes. Pay in RMB with no currency conversion markups or extra top-up fees. <a href="https://s.markup.com.cn/packycode">Sign up through the link</a> and start building today.
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/ctapi" target="_blank">
-        <img src="./assets/readme/sponsors/crazytoken-en.webp" width="300" alt="CrazyToken" />
-      </a>
-    </td>
-    <td valign="middle">
-      <a href="https://s.markup.com.cn/ctapi">CrazyToken</a> provides APIs for leading models including Claude, GPT, Gemini, Kimi, GLM, DeepSeek, Qwen, and Grok. Connect it to OpenBidKit to write, expand, and polish bid proposals with ease.<br />
-      💰<strong>As low as 0.05×</strong>: Save up to 99%, with transparent token-level billing.<br />
-      ✨<strong>Official native routes</strong>: Undiluted access, no mixed models, and no long-context compression, so the model keeps its native output quality.<br />
-      ⚡<strong>Fast, stable, and high-concurrency with no rate limits</strong>: Makes technical proposal drafting, section expansion, and multi-task processing smoother.<br />
-      🎁<strong>$20 in credits for new sign-ups</strong>: Register through this <a href="https://s.markup.com.cn/ctapi">exclusive link</a> to claim trial credits, with extra bonus credits on top-up. <strong>One-on-one live remote setup</strong> is available to help you connect the model API.
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/a6api" target="_blank">
-        <img src="./assets/readme/sponsors/a6api.webp" width="300" alt="A6 Token Exchange" />
-      </a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://s.markup.com.cn/a6api">[AI Token Exchange · The Pinduoduo of Tokens]</a></strong><br />
-      🛒 <strong>10,000+ Providers Competing, One-Stop Price Comparison</strong><br />
-      GPT pricing as low as 0.01×. Smart routing automatically picks fast, cost-effective channels — access models across the network with a single API key.<br />
-      🛡 <strong>Authentic Channels, 10× Compensation for Counterfeits</strong><br />
-      Strict enforcement against diluted models, fakes, and inflated token counts — low prices without compromising quality.<br />
-      🎁 <strong><a href="https://s.markup.com.cn/a6api">Click Here - 10 Million Free Tokens Daily</a></strong><br />
-      Auto-refreshed every day for daily use. Invite 1 friend to register and get another 10 million tokens that never expire!
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://www.qiniu.com/" target="_blank">
-        <img src="./assets/readme/sponsors/qiniu-en.webp" width="300" alt="Qiniu Cloud" />
-      </a>
-    </td>
-    <td valign="middle">
-      Qiniu Cloud is a service sponsor of OpenBidKit and provides cloud resources through its <a href="https://www.qiniu.com/ai-open-source-support#project-examples">AI Open Source Support Program</a>. <a href="https://www.qiniu.com/">Visit Qiniu Cloud</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/prodclub" target="_blank">
-        <img src="./assets/readme/sponsors/prodclub.webp" width="300" alt="ProdClub" />
-      </a>
-    </td>
-    <td valign="middle">
-      ProdClub specializes in ChatGPT subscription top-ups directly to your own account, handling orders directly and processing a thousand orders daily with reliable service. It offers Plus, Pro 5X, and Pro 20X plans, with automatic activation on your own account after payment via QR code. It also offers refunds for the price difference when upgrading from Plus to Pro, 24/7 online customer support before and after purchase, and invoices for proof of purchase and service accountability. ChatGPT/Codex SMS verification services are also available. <a href="https://s.markup.com.cn/prodclub">Visit ProdClub</a> and use promo code SP7CGN for a discount. Final prices are shown on the order page.
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <a href="https://s.markup.com.cn/sjbg" target="_blank">
-        <img src="./assets/readme/sponsors/sjbg.webp" width="300" alt="Sichuan Lixiang Accounting Firm Co., Ltd." />
-      </a>
-    </td>
-    <td valign="middle">
-      Sichuan Lixiang Accounting Firm Co., Ltd., established Jan. 25, 1995. Services: audit reports; mergers, divisions and liquidations; final accounts and nonprofit audits; annual filings; capital verification; performance evaluation; tenure and exit audits; accounting advisory; forensic accounting; accounting, tax and management consulting; accounting training; tech project acceptance; and investment feasibility studies. Nationwide service! Tel/WeChat: 18782234757. Email: 18782234757@163.com. Website: <a href="https://s.markup.com.cn/sjbg">https://bidpower.cc.cd</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="320" align="center" valign="middle">
-      <img src="./assets/readme/sponsors/dxbs.webp" width="300" alt="Haili Bid Writing - Professional Bid Writing Service" />
-    </td>
-    <td valign="middle">
-      <strong>Professional Bid Writing Service</strong>: 15 years of bidding experience, proficient in end-to-end workflows for military procurement, State Grid, government procurement, e-bidding, and blind bids. Rush orders accepted with overnight turnaround to meet deadlines; written from an evaluator's perspective with three-tier review for strict quality control—guaranteeing both quality and on-time delivery for high scores with zero disqualification.<br />
-      📞 <strong>Tel</strong>: 15075282003 ｜ <strong>WeChat</strong>: m416563994 ｜ <strong>QQ</strong>: 404624070 
-    </td>
-  </tr>
-</table>
 
 <br />
 

@@ -1,5 +1,4 @@
 import { corsHeaders, json } from './http.js';
-import { handleAdminAds, handlePublicAds } from './routes/ads.js';
 import { handleAgentRuntime } from './routes/agentRuntime.js';
 import { handleAdminChangelogs, handlePublicChangelogLatest, handlePublicChangelogs } from './routes/changelog.js';
 import { handleClients, handleClientDetail, handleIpStats } from './routes/clients.js';
@@ -46,7 +45,6 @@ const routes = new Map([
   ['/resources', handlePublicResources],
   ['/resource-image', handleResourceImage],
   ['/system-settings', handlePublicSystemSettings],
-  ['/ads', handlePublicAds],
   ['/plugins', handlePublicPlugins],
   ['/plugins/download', handlePublicPluginDownload],
   ['/dependencies', handlePublicDependencies],
@@ -62,7 +60,6 @@ const routes = new Map([
   ['/api/plugins/sync', handleAdminPluginSync],
   ['/api/dependencies', handleAdminDependencies],
   ['/api/system-settings', handleAdminSystemSettings],
-  ['/api/ads', handleAdminAds],
   ['/api/overview', handleOverview],
   ['/api/clients', handleClients],
   ['/api/client-detail', handleClientDetail],

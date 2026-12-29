@@ -60,8 +60,6 @@
 | `GET/POST/DELETE /api/resources` | `RESOURCE_DB` + R2 + AE | `ADMIN_TOKEN` | 资源管理 |
 | `GET /system-settings` | R2 | 无 | 返回客户端当前加群二维码地址；未配置时返回空地址 |
 | `POST /api/system-settings` | R2 | `ADMIN_TOKEN` | 覆盖上传当前加群二维码 |
-| `GET /ads` | R2 | 无 | 客户端侧边栏启用广告列表（图片 + 跳转链接），按排序返回 |
-| `GET/POST/DELETE /api/ads` | R2 + AE | `ADMIN_TOKEN` | 侧边栏广告管理；每条含图片、跳转链接、启停、排序和点击量（累计 + AE 今天） |
 | `GET /plugins` | `RESOURCE_DB` + R2 | 无 | 插件市场列表，当前版作为升级目标，同时返回保留的上一版信息和地址 |
 | `POST /plugins/download` | `RESOURCE_DB` | 无 | 累计插件成功下载次数 |
 | `GET/POST/DELETE /api/plugins` | `RESOURCE_DB` + R2 | `ADMIN_TOKEN` | 插件管理；新增、更新和删除会同步维护 R2 安装包 |
@@ -92,7 +90,6 @@
 | 最近事件 | 只读 AE，不入 D1 |
 | 留存 | Cron 写入 `stats_client_activity` 和固定 30 天 `stats_retention`，页面只读 D1 最新快照，忽略当天数据 |
 | 资源点击量 | `RESOURCE_DB.resources.click_count` 保存历史累计（每日 Cron 按 AE 昨日增量累加），页面查询时加上 AE 今天点击量 |
-| 广告点击量 | R2 广告对象 `click_count` 元数据保存历史累计（每日 Cron 按 AE 昨日增量累加），管理接口返回时加上 AE 今天点击量；公开 `/ads` 不返回统计 |
 | 版本客户端数 | D1 历史来自 `stats_clients.last_active_version` 当前分组重算；今天/7天/30天来自 AE 去重客户端数 |
 | 模型 Total Tokens | `ai_request` 的 `double4` 按 `_sample_interval` 聚合，历史写入 `stats_models.total_tokens` |
 | 模型每日统计 | Cron models stage 按天写 `stats_models_daily` 明细（写完后落完成哨兵行）和 `stats_daily` 的 `text_request_count`/`text_total_tokens`/`image_request_count`/`image_total_tokens`；模型使用 7天/30天 以窗口内最早无哨兵日期为界，之前读每日表、之后读 AE 合并，顶部范围汇总读 `stats_daily` 模型列加同一 AE 尾部；模型趋势同样按哨兵分区读每日表按日聚合 |
@@ -110,7 +107,7 @@
 | `config_usage` | 配置使用 |
 | `ai_request` | 模型使用、AI 请求、Token |
 | `resource_click` | 资源点击 |
-| `ad_click` | 侧边栏广告点击，`blob9` 为广告 id |
+| `ad_click` | 历史侧边栏广告点击（兼容旧版客户端上报），`blob9` 为广告 id |
 | `agent_runtime` | Agent 执行成功率、失败率、重试率和重试后成功率 |
 
 `config_usage` 使用 `config_key/config_value` 键值对上报，每个配置项一条事件。Worker 从 Cloudflare 真实客户端 IP 请求头读取公网 IP 并写入 `blob13`，客户端不自报 IP；`CF-Pseudo-IPv4` 不参与统计。授权状态写入 `blob14-blob18`，只包含状态、授权类型、有效期日期和可信来源标记，不上传设备原始指纹。`ai_request` 只采集请求类型、服务商、endpoint host、模型名和 token 用量，不采集 API Key、Prompt、响应内容或错误详情。`agent_runtime` 额外接收运行时注册表 ID 和 `agent_runtime_model_retry_count`，新版统计编码到 `blob9=v4|<runtime>|<success|failed>|m<model-retry-count>|<provider>|<host>|<model>`；旧版 v3 的 `r<0-3>` 继续表示结果修复次数并独立汇总，不采集 API Key、任务内容、错误详情、Prompt、输出或本地路径。
